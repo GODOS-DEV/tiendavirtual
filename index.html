@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GODOX - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>GODOX</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>Bienvenidos a mi Portfolio</h2>
+        <p>¡Hola! Soy GODOX, estudiante de Ingeniería de Sistemas con una pasión desbordante por la tecnología y la innovación. Mi misión es transformar ideas en soluciones digitales que impacten positivamente. En este espacio, comparto mis proyectos más destacados, cada uno diseñado con creatividad y dedicación. Aquí encontrarás una muestra de mi trabajo, desde aplicaciones web interactivas hasta modelos de inteligencia artificial, todos creados con un enfoque en la excelencia técnica y la experiencia del usuario. ¡Explora y descubre cómo la ingeniería de sistemas puede cambiar el mundo!</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-container">
+            <div class="project-card" onclick="toggleDescription(this)">
+                <img src="aplicacionweb.jpg" alt="Proyecto 1">
+                <h3> Aplicación Web Interactiva</h3>
+                <p class="description">Una app web que utiliza HTML5, CSS3 y JS para crear experiencias dinámicas. Incluye animaciones y responsive design.</p>
+            </div>
+            <div class="project-card" onclick="toggleDescription(this)">
+                <img src="aplicacioncel.png" alt="Proyecto 2">
+                <h3> App Móvil para Gestión de Tareas</h3>
+                <p class="description">Desarrollada con React Native, permite organizar tareas con notificaciones en tiempo real.</p>
+            </div>
+            <div class="project-card" onclick="toggleDescription(this)">
+                <img src="ia.jpg" alt="Proyecto 3">
+                <h3> Modelo de IA para Predicción</h3>
+                <p class="description">Usando Python y TensorFlow, este modelo predice tendencias basadas en datos históricos.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 GODOX. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
